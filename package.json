@@ -1,0 +1,24 @@
+{
+  "name": "@gonzih/skills-government",
+  "version": "1.0.0",
+  "description": "Government and public sector skills for Claude Code",
+  "keywords": ["claude", "claude-code", "skills", "government", "policy", "public-sector"],
+  "homepage": "https://github.com/gonzih/skills-government",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gonzih/skills-government.git"
+  },
+  "license": "MIT",
+  "claude": {
+    "type": "skills",
+    "skills": [
+      "skills/policy-brief.md",
+      "skills/constituent-response.md",
+      "skills/grant-application.md",
+      "skills/rfi-response.md"
+    ]
+  },
+  "files": [
+    "skills/"
+  ]
+}
