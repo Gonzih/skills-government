@@ -37,6 +37,14 @@ Produce a well-organized policy brief with these sections:
 - Target length: 1-2 pages (500-1000 words) unless the user specifies otherwise
 - Tailor tone to the audience: cabinet memo vs. public consultation document vs. legislative staff brief
 
+## Live Data Sources
+
+Use these APIs to ground policy briefs in current, authoritative data:
+
+- **Congress.gov API** (`api.congress.gov`) — Retrieve full bill text, bill status, amendments, congressional record entries, and committee reports. Useful for citing specific legislation or tracking the status of relevant bills.
+- **Regulations.gov API** (`api.regulations.gov`) — Access public comments, dockets, and proposed/final rules published by federal agencies. Useful for documenting the regulatory landscape and public stakeholder positions.
+- **CBO Cost Estimates** (`www.cbo.gov/cost-estimates`) — Congressional Budget Office scoring of legislation. Cite CBO estimates for any policy option involving federal expenditure or revenue impact.
+
 ## Ask clarifying questions if needed
 
 If the user has not provided the following, ask before drafting:
