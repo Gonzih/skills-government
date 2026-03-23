@@ -49,6 +49,14 @@ Ask for or confirm the following if not provided:
 - Ensure costs are reasonable, allowable, and allocable
 - Note any cost-share or matching funds
 
+## Live Data Sources
+
+Use these resources to identify opportunities and support the application:
+
+- **Grants.gov FIND API** (`api.grants.gov/v1/api/search`) — Search active federal funding opportunities by agency, category, eligibility, and CFDA number. Use to verify the grant is open and pull official NOFO details.
+- **SAM.gov Entity Registration** (`sam.gov`) — Confirm your organization's active SAM registration (required for federal awards). Look up UEI numbers and registration expiration dates.
+- **USASpending.gov** (`api.usaspending.gov`) — Search past federal award data to find comparable grants, typical award amounts, and prior recipients for the same program. Useful for benchmarking budget requests.
+
 ## Writing Guidelines
 
 - **Follow the NOFO exactly** — answer every required question in the order asked

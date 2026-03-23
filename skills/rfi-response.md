@@ -59,6 +59,14 @@ Ask for or confirm the following if not provided:
    - Summary of key points and recommendations
    - Offer to provide additional information or participate in follow-up
 
+## Live Data Sources
+
+Use these resources to find RFIs and research the acquisition landscape:
+
+- **SAM.gov RFI / Sources Sought Database** (`sam.gov/opp`) — Search for active RFIs, Sources Sought notices, and pre-solicitation notices by keyword, agency, NAICS code, or set-aside type.
+- **beta.SAM.gov Opportunity Search** (`sam.gov/search`) — Full-text search across contract opportunities including RFIs; filter by status, date, and agency.
+- **NAICS Code Lookup API** (`api.census.gov/data/naics`) — Look up the correct North American Industry Classification System code(s) for your response. Accurate NAICS codes affect eligibility and set-aside determinations.
+
 ## Writing Guidelines
 
 - **Be specific**: vague responses are ignored; cite data, programs, or case examples

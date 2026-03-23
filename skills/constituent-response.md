@@ -36,6 +36,13 @@ When the user asks you to write a constituent response, follow this approach:
 - If replying on behalf of an elected official, write in first person from the official's voice
 - Include relevant contact information or reference numbers for follow-up
 
+## Live Data Sources
+
+Use these APIs to enrich constituent responses with accurate, district-specific data:
+
+- **House/Senate Correspondence Templates** — Follow official office correspondence standards; consult your chamber's Member Services or constituent communications guidelines for approved templates and response language.
+- **Census API** (`api.census.gov`) — Look up district-level demographics, population data, economic indicators, and housing statistics. Use to personalize responses with data relevant to the constituent's community.
+
 ## Ask clarifying questions if needed
 
 If the user has not provided, ask before drafting:
